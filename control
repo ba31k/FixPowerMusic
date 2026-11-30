@@ -1,0 +1,12 @@
+Package: com.bazik1337.fixpowermusic
+Name: FixPowerMusic
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: fix slow screen wake when the player is on the lockscreen
+Homepage: https://t.me/ba31k_tweaks
+Maintainer: bazik1337 <https://t.me/bazik1337>
+Author: bazik1337 <https://t.me/bazik1337>
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 16.0)
+Depiction: https://repo.ba31k.com/depictions/com.bazik1337.fixpowermusic/
+SileoDepiction: https://repo.ba31k.com/depictions/com.bazik1337.fixpowermusic/depiction.json
